@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-06T19:38:34Z",
+ "updated": "2026-12-08T02:28:57Z",
  "count": 50,
  "entries": [
+  {
+   "title": "Spider-Man: Brand New Day",
+   "year": 2026,
+   "rating": 4.0,
+   "watched": "2026-12-07",
+   "rewatch": false,
+   "uri": "https://letterboxd.com/lordwoogie/film/spider-man-brand-new-day/",
+   "tmdbId": "969681"
+  },
   {
    "title": "Godzilla Minus Zero",
    "year": 2026,
@@ -442,15 +451,6 @@
    "rewatch": true,
    "uri": "https://letterboxd.com/lordwoogie/film/casablanca/",
    "tmdbId": "289"
-  },
-  {
-   "title": "Clown in a Cornfield",
-   "year": 2025,
-   "rating": 2.5,
-   "watched": "2025-07-07",
-   "rewatch": false,
-   "uri": "https://letterboxd.com/lordwoogie/film/clown-in-a-cornfield/",
-   "tmdbId": "713364"
   }
  ]
 }
